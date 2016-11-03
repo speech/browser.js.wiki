@@ -1,4 +1,4 @@
-[WikiHome](security)
+[WikiHome](wiki)
 ====================
 [Security](security)
 --------------------
